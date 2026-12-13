@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Scripted SMP – Bewirb dich jetzt</title>
+<meta name="description" content="Scripted SMP: Minecraft-Server mit Story, Events und Bewerbung.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="logo" href="#top">SCRIPTED<span>SMP</span></a>
+  <div class="links"><a href="#features">Features</a><a href="#regeln">Regeln</a><a href="#bewerben">Bewerbung</a><a href="#faq">FAQ</a></div>
+  <a class="btn" href="#bewerben">Bewerben</a>
+</nav></div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <span class="badge">Staffel 1 · Bewerbungen offen</span>
+  <h1>Ein SMP mit <em>Story</em>.<br>Ein Server voller Skripte.</h1>
+  <p>Eine ausgewählte Community, eine geplante Handlung und Events, die die Welt verändern. Bewirb dich und werde Teil der Geschichte.</p>
+  <div class="cta"><a class="btn" href="#bewerben">Jetzt bewerben</a><a class="btn ghost" href="#features">Mehr erfahren</a></div>
+  <div class="ip"><span id="ipText">play.deinserver.de</span><button id="copyIp" type="button">Kopieren</button></div>
+  <div class="stats">
+    <div class="stat"><b>1.21</b><span>Minecraft-Version</span></div>
+    <div class="stat"><b>20</b><span>Spielerplätze</span></div>
+    <div class="stat"><b>Wöchentlich</b><span>Story-Episoden</span></div>
+    <div class="stat"><b>Whitelist</b><span>Nur mit Bewerbung</span></div>
+  </div>
+</div></div>
+
+<section id="features"><div class="wrap">
+  <h2>Was dich erwartet</h2><p class="sub">Kein normaler Survival-Server, sondern eine erzählte Welt.</p>
+  <div class="grid">
+    <div class="card"><div class="ic">📜</div><h3>Geskriptete Story</h3><p>Jede Episode folgt einem Drehbuch mit Wendungen, Rollen und Konsequenzen.</p></div>
+    <div class="card"><div class="ic">⚔️</div><h3>Events &amp; Kriege</h3><p>Fraktionen, Allianzen und große Events, die die Karte dauerhaft verändern.</p></div>
+    <div class="card"><div class="ic">🎬</div><h3>Content-freundlich</h3><p>Streamen und Aufnehmen ist ausdrücklich erwünscht, inklusive Kamera-Setups.</p></div>
+    <div class="card"><div class="ic">🛡️</div><h3>Faire Moderation</h3><p>Ein aktives Team und klare Regeln sorgen für eine entspannte Atmosphäre.</p></div>
+  </div>
+</div></section>
+
+<section id="regeln" style="background:var(--surface)"><div class="wrap">
+  <h2>Regeln</h2><p class="sub">Kurz und klar. Wer sie bricht, fliegt von der Whitelist.</p>
+  <ol class="rules">
+    <li>Sei respektvoll. Kein Hass, keine Beleidigungen, kein Mobbing.</li>
+    <li>Kein Cheaten, keine Hacks, keine unerlaubten Mods oder Exploits.</li>
+    <li>Kein Griefing und kein Stehlen außerhalb von Story-Events.</li>
+    <li>Bleib in deiner Rolle, wenn die Story es verlangt.</li>
+    <li>Spoiler für die Story bleiben im Team- und Spielerkreis.</li>
+    <li>Den Anweisungen des Teams ist Folge zu leisten.</li>
+  </ol>
+</div></section>
+
+<section id="bewerben"><div class="wrap">
+  <h2>Bewirb dich</h2><p class="sub">Fülle das Formular aus. Du bekommst einen fertigen Text, den du an das Team schickst.</p>
+  <div class="form">
+    <div class="row">
+      <div><label for="mc">Minecraft-Name *</label><input id="mc" autocomplete="off"></div>
+      <div><label for="dc">Discord-Name *</label><input id="dc" autocomplete="off"></div>
+    </div>
+    <div class="row">
+      <div><label for="age">Alter *</label><input id="age" type="number" min="1" max="99"></div>
+      <div><label for="edition">Edition</label><select id="edition"><option>Java</option><option>Bedrock</option></select></div>
+    </div>
+    <div class="row">
+      <div><label for="hours">Spielzeit pro Woche</label><select id="hours"><option>unter 5 Stunden</option><option>5–15 Stunden</option><option>15–30 Stunden</option><option>über 30 Stunden</option></select></div>
+      <div><label for="rec">Aufnahme/Streaming</label><select id="rec"><option>Nein</option><option>Ja, gelegentlich</option><option>Ja, regelmäßig</option></select></div>
+    </div>
+    <label for="exp">Erfahrung mit SMPs</label><textarea id="exp" placeholder="Auf welchen SMPs warst du schon?"></textarea>
+    <label for="why">Warum sollen wir dich nehmen? *</label><textarea id="why" placeholder="Erzähl uns etwas über dich und deine Idee für eine Rolle."></textarea>
+    <label class="check"><input type="checkbox" id="rules"><span>Ich habe die Regeln gelesen und akzeptiere sie.</span></label>
+    <div class="err" id="err" role="alert"></div>
+    <button class="btn" id="submit" type="button">Bewerbung erstellen</button>
+    <div id="result">
+      <label for="out">Deine Bewerbung: kopiere sie und schicke sie ans Team</label>
+      <textarea id="out" readonly></textarea>
+      <p style="margin-top:12px"><button class="btn ghost" id="copyOut" type="button">Text kopieren</button></p>
+    </div>
+  </div>
+</div></section>
+
+<section id="faq" style="background:var(--surface)"><div class="wrap">
+  <h2>FAQ</h2><p class="sub">Die häufigsten Fragen.</p>
+  <details><summary>Wie lange dauert die Antwort?</summary><p>In der Regel melden wir uns innerhalb weniger Tage über Discord.</p></details>
+  <details><summary>Brauche ich einen Mikrofon-Account?</summary><p>Ein Mikrofon ist empfohlen, weil Events über Voice-Chat laufen.</p></details>
+  <details><summary>Darf ich Videos hochladen?</summary><p>Ja. Bitte halte dich dabei an die Spoiler-Regeln der Story.</p></details>
+  <details><summary>Was passiert nach der Annahme?</summary><p>Du wirst auf die Whitelist gesetzt und bekommst alle Infos zum Start.</p></details>
+</div></section>
+</main>
+
+<footer><div class="wrap">© 2026 Scripted SMP · Kein offizielles Minecraft-Produkt. Nicht mit Mojang oder Microsoft verbunden.</div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
